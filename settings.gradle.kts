@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Analytics and Reports"
 include(":app")
-include(":analytics_reports_library")
+include(":analytics-core")
+include(":analytics-compose")
